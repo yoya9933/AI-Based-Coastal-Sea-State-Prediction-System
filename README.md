@@ -1,12 +1,14 @@
-# 🌊 浮標資料分析與近岸作業適宜性評估平台
+# 近岸海況預測｜Coastal Sea-State Prediction
 
-## 專案簡介
+用 Streamlit 探索浮標觀測資料，並用 LSTM 觀察波高、風速等海況變數的預測趨勢。這是研究原型，模型輸出不應用來取代官方海象預報、航行規範或現場判斷。
 
-本專案是一個基於 Streamlit 開發的互動式網頁應用程式，專為海洋浮標觀測資料的分析與視覺化而設計。它不僅提供多站點的資料探索、統計分析與相關性研究，更整合了深度學習模型進行時間序列預測，最終目標是**評估特定海域的航行適宜性**，為航運、漁業及海洋研究提供數據驅動的決策支援。
+- **想重現本專案：**見下方「如何開始」，入口為 `app.py`。
+- **想看另一個浮標分析實作：**[浮標資料分析與航道風險評估 V2](https://github.com/yoya9933/Buoy-data-analysis-V2) 提供資料品質檢查、門檻判讀與模型驗證限制的說明。
 
 ## 核心功能
 
-*   **🧠 智慧化海象預測**: 使用 LSTM 等先進的深度學習模型，對關鍵海洋參數（如波高、風速）進行未來趨勢預測。
+- 探索與視覺化浮標觀測資料。
+- 執行 LSTM 時間序列預測，並對照歷史觀測。
 
 ## 🛠️ 技術棧 (Technology Stack)
 
@@ -15,15 +17,6 @@
 - **資料視覺化**: [Plotly](https://plotly.com/python/), [Matplotlib](https://matplotlib.org/), [Windrose](https://github.com/python-windrose/windrose)
 - **機器學習/深度學習**: [TensorFlow](https://www.tensorflow.org/), [Scikit-learn](https://scikit-learn.org/), [Prophet](https://facebook.github.io/prophet/)
 - **時間序列分析**: [ruptures](https://centre-borelli.github.io/ruptures-docs/), [pmdarima](https://alkaline-ml.com/pmdarima/)
-
-## 🎯 使用對象
-
-本平台主要服務於以下領域的專業人士與研究者：
-
-*   **航運業者與港務管理人員**: 用於評估航線風險，優化航行計畫。
-*   **海洋科學研究者**: 用於探索海象數據、驗證海洋模型。
-*   **漁業從業者**: 了解作業海域的環境變化，確保出航安全。
-*   **數據分析師與工程師**: 作為一個結合 Streamlit 與 LSTM 分析的應用範例。
 
 ## 🚀 如何開始 (Getting Started)
 
@@ -76,7 +69,6 @@
 
 ```
 浮標資料航道分析必要/
-├── .venv/                  # 虛擬環境目錄
 ├── Noto_Sans_TC/           # 專案使用的字體檔案
 ├── pages/                  # Streamlit 功能頁面模組
 │   └── 🌊_LSTM模型預測(beta).py
@@ -100,7 +92,7 @@
 
 ## 📊 功能展示
 
--   **時間序列預測**: 利用 LSTM 模型，對未來數小時或數天的海象數據進行預測，並將預測結果與歷史數據進行對比。
+-   **時間序列預測**: 利用 LSTM 模型，對未來數小時或數天的海象數據進行預測，並將預測結果與歷史數據進行對比；本頁未提供獨立測試的準確率或實際部署成效。
 
 ## 📝 未來展望
 
